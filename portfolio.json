@@ -1,5 +1,10 @@
 {
-  "cash_usd": 10127.244305551916,
-  "positions": {},
+  "cash_usd": 9114.519874996724,
+  "positions": {
+    "ETHUSD": {
+      "qty": 0.6869607658035095,
+      "entry_price": 1474.21
+    }
+  },
   "history": []
 }
